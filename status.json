@@ -1,7 +1,7 @@
 {
-  "online": true,
+  "online": false,
   "players": 0,
-  "maxPlayers": 64,
-  "hostname": "Over Take City",
-  "updatedAt": "2026-12-28T03:23:11.691076+00:00"
+  "maxPlayers": 0,
+  "hostname": "",
+  "updatedAt": "2026-12-28T11:55:55.785691+00:00"
 }
