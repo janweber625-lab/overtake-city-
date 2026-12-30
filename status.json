@@ -1,7 +1,7 @@
 {
-  "online": true,
+  "online": false,
   "players": 0,
-  "maxPlayers": 64,
-  "hostname": "default FXServer",
-  "updatedAt": "2026-12-30T00:58:15.152689+00:00"
+  "maxPlayers": 0,
+  "hostname": "",
+  "updatedAt": "2026-12-30T07:34:20.383659+00:00"
 }
